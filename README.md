@@ -14,20 +14,6 @@ I'm Mauricio, a mid-level software developer from Brazil with a degree in Comput
 
 Outside work, I enjoy experimenting with game development, real-time multiplayer architecture and gamified applications. I'm also learning Japanese.
 
-```ruby
-class Developer
-  def initialize
-    @alias = 'Kaine-Koyomi'
-    @main_stack = ['Ruby', 'Rails', 'PostgreSQL']
-    @interests = [:backend, :game_dev, :real_time_systems]
-    @currently_learning = ['Japanese', 'Multiplayer architecture']
-  end
-
-  def mission
-    'Build things worth using.'
-  end
-end
-```
 
 ## 02 / Arsenal — 技術
 
@@ -55,9 +41,8 @@ end
 ## 04 / Activity — 記録
 
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kaine-Koyomi&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=f87171" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaine-Koyomi&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Repository languages" />
-
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Kaine-Koyomi&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=f87171" alt="GitHub statistics" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kaine-Koyomi&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Repository languages" />
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kaine-Koyomi&bg_color=0d1117&color=a78bfa&line=f87171&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" />
 </div>
 
